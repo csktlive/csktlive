@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">Hey, I’m Ry 👋</h1>
 
-<!--
-**csktlive/csktlive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Software Engineer • Cybersecurity Intelligence • Pentesting • Ethical Hacking  
+<br/>
+Building privacy-first systems at <a href="https://casket.live" target="_blank">casket.live</a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Focus Areas
+
+> Code with purpose. Secure by default. Private by design.
+
+- Full-stack software engineering  
+- Cybersecurity intelligence operations  
+- Penetration testing & vulnerability research  
+- Ethical hacking & system hardening  
+- Privacy-first web applications  
+
+---
+
+## 🔥 Active Project
+
+<details>
+<summary><strong>🚨 BurnRoom — Secure RAM-Only Relay</strong></summary>
+
+A real-time communication relay built for privacy.
+
+✔ No accounts  
+✔ No storage  
+✔ End-to-end encrypted in-browser  
+✔ Data exists only in memory  
+
+When the session ends — everything is gone.
+
+</details>
+
+---
+
+## ⚙️ Tooling & Tech
+
+```txt
+Frontend:   React, Tailwind, modern UI systems
+Backend:    Node.js, real-time APIs, secure services
+Security:   Pentesting tools, encryption workflows, threat modeling
+Infra:      Automation, scalable SaaS architecture
